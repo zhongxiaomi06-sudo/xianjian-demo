@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>弦间 · 现场测试站</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px; max-width: 640px; margin-inline: auto;
+      background: #14161a; color: #e8e6e3;
+      font-family: -apple-system, "PingFang SC", system-ui, sans-serif;
+    }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    h1 small { font-size: 14px; color: #8ab4f8; margin-left: 8px; }
+    h2 { font-size: 17px; }
+    .hint { color: #9aa0a6; font-size: 13px; line-height: 1.6; }
+    .field { display: block; margin: 16px 0 12px; font-size: 14px; color: #9aa0a6; }
+    .field input {
+      display: block; margin-top: 6px; width: 100%; padding: 12px;
+      font-size: 20px; font-family: ui-monospace, monospace;
+      background: #1e2126; color: #e8e6e3; border: 1px solid #3c4043; border-radius: 8px;
+    }
+    button {
+      padding: 14px 20px; margin: 4px 8px 4px 0; font-size: 17px;
+      border: 1px solid #3c4043; border-radius: 8px;
+      background: #1e2126; color: #e8e6e3; cursor: pointer;
+    }
+    button.primary { background: #8ab4f8; color: #14161a; border-color: transparent; font-weight: 600; }
+    button:disabled { opacity: 0.4; cursor: default; }
+    .status { margin: 12px 0; font-size: 14px; color: #fdd663; min-height: 20px; }
+    .progress { height: 6px; background: #1e2126; border-radius: 3px; overflow: hidden; }
+    .progress div { height: 100%; width: 0; background: #8ab4f8; transition: width 0.2s linear; }
+    .meter { height: 10px; background: #1e2126; border-radius: 5px; overflow: hidden; margin: 4px 0 10px; }
+    .meter div { height: 100%; width: 0; background: #81c995; transition: width 0.15s linear; }
+    .detail { margin-top: 16px; font-size: 13px; color: #9aa0a6; }
+    .detail pre {
+      font-size: 11px; line-height: 1.5; overflow-x: auto;
+      background: #1e2126; padding: 10px; border-radius: 8px;
+    }
+    .live { font-size: 13px; font-family: ui-monospace, monospace; color: #9aa0a6;
+      max-height: 40vh; overflow-y: auto; padding-left: 22px; }
+    .live li { margin: 2px 0; }
+    .verdict { font-size: 14px; line-height: 1.8; background: #1e2126;
+      padding: 12px; border-radius: 8px; }
+    .verdict b { color: #81c995; font-size: 20px; }
+    table.matrix { width: 100%; border-collapse: collapse; font-size: 12px;
+      font-family: ui-monospace, monospace; }
+    .matrix th, .matrix td { padding: 5px 6px; text-align: left;
+      border-bottom: 1px solid #2a2d33; }
+    .matrix th { color: #9aa0a6; font-weight: normal; }
+    .o-correct td, .o-silent td { color: #81c995; }
+    .o-wrong td, .o-missed td, .o-false-alarm td { color: #f28b82; }
+    .o-onset-missed-allowed td, .o-observed-pitch td, .o-observed-silent td { color: #fdd663; }
+    .live li.unpitched { color: #5f6368; }
+    .roles { display: grid; gap: 12px; margin-top: 20px; }
+    .role {
+      display: block; padding: 18px; border: 1px solid #3c4043; border-radius: 12px;
+      text-decoration: none; color: inherit;
+    }
+    .role b { display: block; font-size: 17px; margin-bottom: 8px; color: #8ab4f8; }
+    .role span { display: block; font-size: 13px; color: #9aa0a6; margin: 3px 0; }
+  </style>
+  <script type="module" crossorigin src="./assets/fieldTest-DssBSLas.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/pitchTracker-Cvw2I80E.js">
+</head>
+<body>
+  <div id="field-test-root"></div>
+</body>
+</html>

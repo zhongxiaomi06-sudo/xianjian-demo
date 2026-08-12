@@ -1,0 +1,760 @@
+{
+  "schemaVersion": "hand-mesh-browser/2.0",
+  "sourceSchemaVersion": "hand-mesh-sequence/1.1",
+  "model": "HaMeR / MANO",
+  "sampleFps": 11.97479,
+  "duration": 8.016842,
+  "frameCount": 96,
+  "roles": [
+    "fretting",
+    "picking"
+  ],
+  "timestamps": [
+    0.0,
+    0.1,
+    0.166667,
+    0.266667,
+    0.333333,
+    0.433333,
+    0.5,
+    0.6,
+    0.666667,
+    0.766667,
+    0.833333,
+    0.933333,
+    1.0,
+    1.1,
+    1.166667,
+    1.266667,
+    1.333333,
+    1.433333,
+    1.5,
+    1.6,
+    1.666667,
+    1.766667,
+    1.833333,
+    1.933333,
+    2.0,
+    2.1,
+    2.166667,
+    2.266667,
+    2.333333,
+    2.433333,
+    2.5,
+    2.6,
+    2.666667,
+    2.766667,
+    2.833333,
+    2.933333,
+    3.0,
+    3.1,
+    3.166667,
+    3.266667,
+    3.333333,
+    3.433333,
+    3.5,
+    3.6,
+    3.666667,
+    3.766667,
+    3.833333,
+    3.933333,
+    4.0,
+    4.1,
+    4.166667,
+    4.266667,
+    4.333333,
+    4.433333,
+    4.5,
+    4.6,
+    4.666667,
+    4.766667,
+    4.833333,
+    4.933333,
+    5.0,
+    5.1,
+    5.166667,
+    5.266667,
+    5.333333,
+    5.433333,
+    5.5,
+    5.6,
+    5.666667,
+    5.766667,
+    5.833333,
+    5.933333,
+    6.0,
+    6.1,
+    6.166667,
+    6.266667,
+    6.333333,
+    6.433333,
+    6.5,
+    6.6,
+    6.666667,
+    6.766667,
+    6.833333,
+    6.933333,
+    7.0,
+    7.1,
+    7.166667,
+    7.266667,
+    7.333333,
+    7.433333,
+    7.5,
+    7.6,
+    7.666667,
+    7.766667,
+    7.833333,
+    7.933333
+  ],
+  "present": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "imageSize": {
+    "width": 1280,
+    "height": 720
+  },
+  "guitar": {
+    "capoFret": 1
+  },
+  "camera": {
+    "model": "pinhole",
+    "focalLengthPx": [
+      1069.551912,
+      1062.954525
+    ],
+    "principalPointPx": [
+      624.763,
+      350.092
+    ],
+    "convention": "opencv-camera-x-right-y-down-z-forward",
+    "source": "MapAnything"
+  },
+  "coordinates": {
+    "registeredVertices": "canonical-guitar-x-nut-to-bridge-y-outward-z-string-1-to-6",
+    "unit": "meter",
+    "guitarPose": "opencv-camera-from-guitar-row-major"
+  },
+  "registration": {
+    "status": "registered",
+    "mode": "camera-pnp",
+    "reason": "operator gate override; bypassed: maximumRoleMedianContactDistanceM 0.01907 exceeds 0.015",
+    "models": {
+      "detector": "IDEA-Research/grounding-dino-base",
+      "segmenter": "sam2.1:sam2.1_hiera_large.pt",
+      "geometry": "facebook/map-anything-apache",
+      "hand": "HaMeR / MANO"
+    },
+    "metrics": {
+      "medianBackgroundMotionPx": 3.6438515186309814,
+      "pairCoverage": 1.0,
+      "maskCoverage": 1.0,
+      "medianTemporalMaskIoU": 0.9832757982986068,
+      "selectedFrameCount": 12,
+      "usablePointCloudCount": 12,
+      "intrinsics": [
+        [
+          1069.551912403475,
+          0.0,
+          624.762514327944
+        ],
+        [
+          0.0,
+          1062.9545250717474,
+          350.0918080855389
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "nutDetectionConfidence": 1.0,
+      "bridgeDetectionConfidence": 0.976283275446961,
+      "soundholeDetectionConfidence": 0.976283275446961,
+      "initialProjectedScaleLengthPx": 717.6832424168185,
+      "detectedScaleLengthPx": 809.7769165039062,
+      "detectedNutPx": [
+        1049.1185302734375,
+        408.1670227050781
+      ],
+      "detectedBridgePx": [
+        250.71368408203125,
+        543.4015502929688
+      ],
+      "detectedSoundholePx": [
+        430.20001220703125,
+        513.0
+      ],
+      "occlusionCompletionKernelPx": 173,
+      "silhouetteIoU": 0.6742483568106589,
+      "medianBoundaryReprojectionErrorPx": 15.640693385866083,
+      "imagePoseOptimizationCost": 1165.8862265958646,
+      "silhouetteIgnoredFraction": 0.26006727430555554,
+      "nutReprojectionErrorPx": 2.305692261153186e-05,
+      "soundholeReprojectionErrorPx": 2.281282638871006e-05,
+      "medianLandmarkReprojectionErrorPx": 2.293487450012096e-05,
+      "consensusSilhouetteIoU": 0.6651802372451917,
+      "consensusBoundaryReprojectionErrorPx": 15.467863421850607,
+      "evaluatedReprojectionFrameCount": 96.0,
+      "silhouetteIoUP10": 0.6462275029905933,
+      "boundaryReprojectionErrorP90Px": 18.694004589727463,
+      "hamerSourceFocalLengthPx": 25000.0,
+      "handCameraFocalScale": 0.04265012874950445,
+      "medianHandBboxReprojectionErrorPx": 2.190876756293477,
+      "registeredCoverage": 1.0,
+      "medianContactConfidence": 0.3432729190946277,
+      "contactFrameCoverage": 0.5104166666666666,
+      "medianContactDistanceM": 0.0030507361089692057,
+      "penetrationP95M": 0.0,
+      "palmNormalAlignmentByRole": {
+        "fretting": 0.9927182587423738,
+        "picking": 0.9927772092531322
+      },
+      "medianPalmNormalAlignment": 0.9927182587423738,
+      "orientationConsensusDegByRole": {
+        "fretting": 153.86198957209757,
+        "picking": 159.43934668872996
+      },
+      "orientationRectifiedRoles": [
+        "fretting",
+        "picking"
+      ],
+      "orientationFrozenFramesByRole": {
+        "fretting": 0,
+        "picking": 0
+      },
+      "contactFrameCoverageByRole": {
+        "fretting": 0.9479166666666666,
+        "picking": 0.07291666666666667
+      },
+      "medianContactDistanceMByRole": {
+        "fretting": 0.0029138017025505075,
+        "picking": 0.019068437781220676
+      },
+      "minimumRoleContactFrameCoverage": 0.07291666666666667,
+      "maximumRoleMedianContactDistanceM": 0.019068437781220676,
+      "fixedCameraScore": 0.5445185601711273,
+      "fixedCameraMarginal": true,
+      "groundingDinoScore": 0.4527658224105835,
+      "poseEstimateCount": 12,
+      "rejectedPoseCount": 0,
+      "occlusionFrameFraction": 1.0,
+      "occlusionRegionFractionMedian": 0.22882052951388887,
+      "medianPoseConfidence": 0.7898589916098006,
+      "medianObservedGuitarLengthRatio": 1.9649583876277283,
+      "poseCoverage": 1.0,
+      "poseJitterTranslationP95M": 0.0,
+      "poseJitterRotationP95Deg": 0.0
+    },
+    "qualityFailures": [
+      "maximumRoleMedianContactDistanceM 0.01907 exceeds 0.015"
+    ],
+    "qualityWarnings": [
+      "silhouetteIoU 0.6742 is below 0.75",
+      "medianBoundaryReprojectionErrorPx 15.64 exceeds 5"
+    ],
+    "camera": {
+      "intrinsics": [
+        [
+          1069.551912403475,
+          0.0,
+          624.762514327944
+        ],
+        [
+          0.0,
+          1062.9545250717474,
+          350.0918080855389
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "convention": "opencv"
+    },
+    "gateOverride": true
+  },
+  "topology": {
+    "vertexCount": 778,
+    "faceCount": 1538
+  },
+  "bounds": {
+    "min": [
+      -0.21706592,
+      -0.10527418,
+      -0.07672044
+    ],
+    "max": [
+      0.12285849,
+      0.10316031,
+      0.0427824
+    ]
+  },
+  "buffers": {
+    "vertices": {
+      "url": "vertices.f32",
+      "dtype": "float32-le",
+      "shape": [
+        96,
+        2,
+        778,
+        3
+      ],
+      "byteLength": 1792512,
+      "sha256": "9062910f8d833784c520f27f75cb3bf2d6c63a8794ad38e230622a6e00d2adbf"
+    },
+    "faces": {
+      "url": "faces.u16",
+      "dtype": "uint16-le",
+      "shape": [
+        1538,
+        3
+      ],
+      "byteLength": 9228,
+      "sha256": "891be3b0461ad790fd0c3bdb3f39092f91eec48d304c56e64f04489a88f8baa8"
+    },
+    "registeredVertices": {
+      "url": "registered-vertices.f32",
+      "dtype": "float32-le",
+      "shape": [
+        96,
+        2,
+        778,
+        3
+      ],
+      "byteLength": 1792512,
+      "sha256": "b7159eafb4d48036fa8ef1e4ca3d0eba101a7910fbdeb2833124d0c7e78bc8df"
+    },
+    "cameraTranslations": {
+      "url": "camera-translations.f32",
+      "dtype": "float32-le",
+      "shape": [
+        96,
+        2,
+        3
+      ],
+      "byteLength": 2304,
+      "sha256": "511a1cbb4c2620128566fc1d787845c26fd336c689ff028e3ce86879c80075f2"
+    },
+    "handBboxes": {
+      "url": "hand-bboxes.f32",
+      "dtype": "float32-le",
+      "shape": [
+        96,
+        2,
+        4
+      ],
+      "byteLength": 3072,
+      "sha256": "6091b99883f3f6b59dcfc98550c627af67e9b0054997970b41c7a3f4d6b25020"
+    },
+    "guitarPoses": {
+      "url": "guitar-poses.f32",
+      "dtype": "float32-le",
+      "shape": [
+        96,
+        4,
+        4
+      ],
+      "byteLength": 6144,
+      "sha256": "92256dcf79a4d91920d432769319a1d27641dd76b3bdf8b77de9da42af7226b8"
+    },
+    "registrationConfidence": {
+      "url": "registration-confidence.f32",
+      "dtype": "float32-le",
+      "shape": [
+        96,
+        3
+      ],
+      "byteLength": 1152,
+      "sha256": "840a4165bde9e55b857772ebc49bf79de1c362967b42915979d31a36c6842f41"
+    }
+  },
+  "video": {
+    "url": "demo-04-12.mp4"
+  }
+}
