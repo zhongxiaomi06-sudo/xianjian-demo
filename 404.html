@@ -1,14 +1,25 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
+  <base href="/xianjian-demo/">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="弦间是一款将吉他教学视频转化为互动谱面与智能跟练课程的 AI 学习工具。">
+  <meta name="description" content="用 8 秒双手动作和同步琴谱，逐帧观察吉他指法。">
   <meta name="theme-color" content="#f2efe7">
   <title>弦间 · AI 吉他陪练</title>
-  <script type="module" crossorigin src="./assets/main-DBuI-__J.js"></script>
+  <script type="module" crossorigin src="./assets/main-DBuI-__J.js?pages=2"></script>
   <link rel="modulepreload" crossorigin href="./assets/pitchTracker-Cvw2I80E.js">
   <link rel="stylesheet" crossorigin href="./assets/main-CsTHhYXI.css">
+<base href="/xianjian-demo/">
+  <style>
+    .upload-panel, .course-library, [data-action="toggle-voice"], .media-mode-switch>div:first-child, .teacher-video, [data-action="open-score-editor"]{display:none!important}
+    [data-upload-area]:not([hidden]){display:block;max-width:630px;margin:2rem auto}
+    .demo-link{width:100%;min-height:108px;border:1px solid #b48b63;background:#fffaf1}
+    .demo-link strong{font-size:clamp(16px,3vw,23px)}
+    .stage-intro h1{font-size:clamp(30px,5vw,68px)}
+    .stage-intro p{line-height:1.8}
+    .home-link{display:inline-block;margin-top:22px;color:#72462b}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#mainContent">跳到主要内容</a>
@@ -47,9 +58,9 @@
       <!-- 上传与解析阶段：页面唯一的入口状态 -->
       <section class="stage" data-stage aria-labelledby="stageTitle">
         <div class="stage-intro" data-stage-intro>
-          <p class="eyebrow"><span></span>视频进来，课程出来</p>
-          <h1 id="stageTitle">上传吉他视频，<em>原地开始弹唱跟练。</em></h1>
-          <p>AI 自动识别音符、和弦与小节，谱面、声音与画面在这一个页面里同步。</p>
+          <p class="eyebrow"><span></span>弦间 · 三维跟练体验</p>
+          <h1 id="stageTitle">放慢八秒，<em>看清每一次换指。</em></h1>
+          <p>拖动时间轴，把双手动作和琴谱对起来。公开版只展示三维动作与谱面，不含原视频、音频和上传转谱。</p>
         </div>
 
         <div class="upload-composition" data-upload-area>
@@ -89,11 +100,12 @@
           </div>
           <button class="demo-link" type="button" data-action="use-demo">
             <span class="demo-play" aria-hidden="true">▷</span>
-            <span><small>查看真实效果</small><strong>播放 8 秒手部重建示例</strong></span>
+            <span><small>进入三维课堂</small><strong>打开 8 秒跟练示例</strong></span>
             <span aria-hidden="true">↗</span>
           </button>
         </div>
 
+        <a class="home-link" href="/">← 钟笑咪的好奇心手账</a>
         <!-- 课程库：服务器上已保存的课程，点开继续跟练，无需重新上传 -->
         <section class="course-library" data-course-library aria-labelledby="courseLibraryTitle">
           <header class="course-library-head">
@@ -187,7 +199,7 @@
               <button class="is-active" type="button" data-speed="1">100%</button>
             </div>
             <button class="text-button" type="button" data-action="open-score-editor" hidden>精修谱面</button>
-            <button class="text-button" type="button" data-action="reupload">换视频</button>
+            <button class="text-button" type="button" data-action="reupload">返回首页</button>
             <button class="secondary-button compact-button" type="button" data-action="finish-practice">结束练习</button>
           </div>
         </div>
@@ -206,14 +218,14 @@
 
             <div class="media-shell" data-practice-media-stage>
               <div class="player-grid">
-              <section class="teacher-pane" id="teacherPane" aria-label="原始教学视频">
+              <section class="teacher-pane" id="teacherPane" aria-label="同步谱面">
                 <div class="teacher-video">
                   <video id="playerVideo" playsinline hidden></video>
                   <div class="abstract-video player-fallback" data-video-fallback>
                     <div class="guitar-neck" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
                     <div class="player-silhouette" aria-hidden="true"></div>
                   </div>
-                  <div class="video-caption"><span>原始教学视频</span><strong data-current-chord>--</strong></div>
+                  <div class="video-caption"><span>同步谱面</span><strong data-current-chord>--</strong></div>
                   <div class="frame-counter">00:00.000</div>
                 </div>
               </section>
@@ -223,12 +235,12 @@
                   <div>
                     <small>STANDARD FINGERING · VIDEO RECONSTRUCTION</small>
                     <h2 id="guitarHandTitle">标准指法与实际动作，彼此独立</h2>
-                    <p>标准手由谱面指法求解器和骨骼模型驱动；视频手只还原原视频动作。可单独查看，也可叠加对照。</p>
+                    <p>标准手由谱面指法求解器和骨骼模型驱动；重建手只还原原视频动作。可单独查看，也可叠加对照。</p>
                   </div>
                   <div class="guitar-hand-tools">
                     <div class="hand-view-switch" role="group" aria-label="手部显示模式">
                       <button class="is-active" type="button" data-hand-view="standard" aria-pressed="true">标准双手</button>
-                      <button type="button" data-hand-view="observed" aria-pressed="false">视频手</button>
+                      <button type="button" data-hand-view="observed" aria-pressed="false">重建手</button>
                       <button type="button" data-hand-view="compare" aria-pressed="false">对照</button>
                     </div>
                     <dl class="guitar-hand-readout" aria-label="当前指法目标" aria-live="polite">
@@ -270,7 +282,7 @@
                         </div>
                       </div>
                       <p class="guitar-reconstruction-source"><span>标准双手来源</span><strong data-standard-hand-source>标准模型加载中</strong></p>
-                      <p class="guitar-reconstruction-source"><span>视频手来源</span><strong data-guitar-hand-source>正在载入</strong></p>
+                      <p class="guitar-reconstruction-source"><span>重建手来源</span><strong data-guitar-hand-source>正在载入</strong></p>
                       <p class="guitar-reconstruction-source"><span>标准双手状态</span><strong data-standard-hand-status data-state="loading">模型加载中</strong></p>
                       <div class="guitar-control-grid">
                         <button class="is-active" type="button" data-guitar-layer="standard" aria-pressed="true">标准指法双手</button>
@@ -303,7 +315,7 @@
                       </div>
                       <p class="guitar-theme-hint" data-guitar-theme-hint>默认演示配色：暖棕舞台 + 暖铜双手 + 琥珀金数据</p>
                     </section>
-                    <p class="guitar-hand-note">蓝色标准左手按求解指法换把和按弦，标准右手按推荐拨弦法触弦；两者都不读取视频网格。暖色视频手只忠实呈现重建动作。对照模式会降低标准双手透明度以减少遮挡。</p>
+                    <p class="guitar-hand-note">蓝色标准左手按求解指法换把和按弦，标准右手按推荐拨弦法触弦；两者都不读取视频网格。暖色重建手只忠实呈现重建动作。对照模式会降低标准双手透明度以减少遮挡。</p>
                   </aside>
                 </div>
               </section>
